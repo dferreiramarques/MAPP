@@ -99,6 +99,10 @@ Confirma sempre de ouvido e usa medidores dedicados para medições de entrega.
 
 Não são necessários ficheiros de áudio, versões anteriores ou ferramentas de desenvolvimento para utilizar a aplicação.
 
+## Privacidade
+
+Nada do que crias é enviado para servidores: os dados ficam no teu browser. Política de privacidade: <https://dferreiramarques.github.io/MAPP/privacy.html>
+
 ## Licença
 
 Este pacote não inclui uma licença de utilização ou distribuição. O titular deverá escolher e acrescentar a licença antes de disponibilizar permissões de reutilização.
